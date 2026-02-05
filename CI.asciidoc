@@ -1,0 +1,20 @@
+= CI Status
+
+Below is the status of GitHub Actions for Workflows within Spring Session.
+You can check https://www.githubstatus.com/ for the status of GitHub Actions itself.
+
+
+[cols="1,1"]
+|===
+| Branch
+| CI
+
+h| `main`
+a| image::https://github.com/spring-projects/spring-session/actions/workflows/continuous-integration-workflow.yml/badge.svg?branch=main[link=https://github.com/spring-projects/spring-session/actions/workflows/continuous-integration-workflow.yml?query=branch%3Amain]
+
+h| `4.0.x`
+a| image::https://github.com/spring-projects/spring-session/actions/workflows/continuous-integration-workflow.yml/badge.svg?branch=4.0.x[link=https://github.com/spring-projects/spring-session/actions/workflows/continuous-integration-workflow.yml?query=branch%3A4.0.x]
+
+h| `3.5.x`
+a| image::https://github.com/spring-projects/spring-session/actions/workflows/continuous-integration-workflow.yml/badge.svg?branch=3.5.x[link=https://github.com/spring-projects/spring-session/actions/workflows/continuous-integration-workflow.yml?query=branch%3A3.5.x]
+|===
